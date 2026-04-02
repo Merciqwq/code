@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/merci/code/换位与质因数"
+relocations:     []
+...
